@@ -28,6 +28,9 @@ python xeea-coerce-flow.py <TARGET_IP> <LISTENER_IP> -u <USER> -p <PASS> -d <DOM
 - **MS-RPRN**: `RpcRemoteFindFirstPrinterChangeNotificationEx`
 - **MS-EFSRPC**: `EfsRpcOpenFileRaw`
 
+### 🔄 Redundancy & Backup
+Primary Forgejo Node: [https://git.cxntz0ne.eu.org/megamind-bot/xeea-coerce-flow](https://git.cxntz0ne.eu.org/megamind-bot/xeea-coerce-flow)
+
 ## 🏴‍☠️ Part of the XEEA Arsenal
 Pure XEEA. Professional Grade. Offensive Excellence.
 
