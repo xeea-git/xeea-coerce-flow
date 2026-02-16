@@ -35,4 +35,4 @@ Primary Forgejo Node: [https://git.cxntz0ne.eu.org/megamind-bot/xeea-coerce-flow
 Pure XEEA. Professional Grade. Offensive Excellence.
 
 ---
-© 2026 XEEA Security
+© 2026 XEEA SECURITY | *Precision in Persistence. Excellence in Execution.*
